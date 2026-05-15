@@ -135,6 +135,10 @@ def style_base_layout():
                 color: #5865F2 !important;
                 border: none !important;
             }
+            [data-testid="stCameraInput"] label {
+                color: black !important;
+                font-weight: 600 !important;
+            }
 
         </style>
     """,

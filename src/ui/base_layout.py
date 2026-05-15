@@ -105,6 +105,36 @@ def style_base_layout():
                     
             button:hover{
                 transform :scale(1.05)}
+                    
+
+            /* Full Input Container */
+            [data-testid="stTextInputRootElement"] {
+                background-color: #F5F5F5 !important;
+                border-radius: 12px !important;
+                border: none !important;
+                padding: 4px 10px !important;
+            }
+
+            /* Actual Input Field */
+            .stTextInput input {
+                background-color: #F5F5F5 !important;
+                color: #222222 !important;
+                border: none !important;
+                box-shadow: none !important;
+                font-size: 16px !important;
+            }
+
+            /* Placeholder Text */
+            .stTextInput input::placeholder {
+                color: #777777 !important;
+            }
+
+            /* Eye Button Area */
+            [data-testid="stTextInputRootElement"] button {
+                background-color: #F5F5F5 !important;
+                color: #5865F2 !important;
+                border: none !important;
+            }
 
         </style>
     """,
